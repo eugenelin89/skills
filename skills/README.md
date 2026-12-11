@@ -1,9 +1,12 @@
-# Install and use skills
+# Install and use individual skills
+
+For **both skills in one plugin**, follow the [Eugene's Toolkit installation guide](../README.md#install-the-toolkit). The steps below cover standalone copies.
 
 For a first try, [open the skill directly](#try-it-without-installing). For repeated use on your Mac, [link the skill to Codex](#install-in-codex-on-macos). For a separate ChatGPT installation, [use the Skills tab](#install-in-chatgpt).
 
 | Skill | Folder name | What it does |
 | --- | --- | --- |
+| [MP3](mp3/SKILL.md) | `mp3` | Converts and verifies authorized audio, with optional Google Drive filing. Specify your account and music folder privately. |
 | [Baseball Music Video](baseball-music-video/SKILL.md) | `baseball-music-video` | Plans and produces a baseball player introduction from photos and a song. Includes a [Thunder Mode preset](baseball-music-video/references/thunder-mode.json) with 24 section cues. |
 
 For future skills, replace `baseball-music-video` in the commands with the folder name under `skills/`. Review the instructions and scripts first. Keep the **whole folder** together so references and helper scripts remain available.
@@ -24,7 +27,7 @@ Expect Christopher Lin, #75, UBC Junior Thunder and a winged crest. For just the
 
 ### 1. Locate the repository
 
-**Already have `~/dev/prompts`?** Skip to step 2. On a new Mac, sign in to GitHub with access to the private repository, then run this in **Terminal**. The GitHub name is `skills` and the local folder is `prompts`.
+**Already have `~/dev/prompts`?** Skip to step 2. On a new Mac, run this in **Terminal**. The GitHub name is `skills` and the local folder is `prompts`.
 
 ```sh
 mkdir -p "$HOME/dev"
@@ -88,7 +91,7 @@ This is separate from the Mac link. Use this option only if your workspace offer
 
 1. Review the skill folder, including the player's name and local paths in the preset. Only upload content you want in that workspace.
 2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer**. Select the complete skill in the format requested. If the picker asks for a ZIP, use the Terminal commands below to package just this skill from the latest local commit.
-3. Wait for the scan and complete any installation prompt. Look under **Installed**. In a new chat, type `@`, choose **Baseball Music Video**, and ask it to plan a 30-second Thunder Mode teaser before rendering.
+3. Wait for the scan and complete any installation prompt. Look under **Installed**. In a new Work conversation, ask for a 30-second Thunder Mode teaser plan using **Baseball Music Video**. If the skill appears in the `@` menu, you can select it there.
 
 **Optional ZIP for upload** — Run this in Terminal if needed. It creates a new folder on your Desktop and prints the ZIP path. It includes the preset and scripts. Uncommitted changes, photos and music stay out of this archive.
 
@@ -128,4 +131,4 @@ Give each reusable workflow a folder named after the skill. Its entry point is `
 3. Write the steps, expected output, and checks. Add `scripts/` for runnable helpers, `references/` for supporting instructions, or `assets/` for reusable resources only when needed.
 4. Test with a representative request. Check that the result meets the stated criteria, then add a link to the [collection](../README.md).
 
-Saving a skill here keeps it under version control. Installation or discovery depends on the assistant you use.
+To include a new standalone skill in Eugene's Toolkit, [update and rebuild the bundle](../README.md#maintain-the-collection).

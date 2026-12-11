@@ -1,0 +1,48 @@
+{
+  "title": "Thunder Mode",
+  "player": "Christopher Lin",
+  "number": "75",
+  "team": "UBC Junior Thunder",
+  "music": "~/Desktop/AI Music/Thunder Mode/ThunderMode.mp3",
+  "photos": [
+    "~/Desktop/AI Music/Christopher-75-Pitching-2026",
+    "~/Desktop/AI Music/Christopher-75-UBC-Flickr"
+  ],
+  "destination": "~/Desktop/ThunderMode_Christopher_Lin_75_v2.mp4",
+  "source_seconds": 305.424,
+  "bars_per_anchor": 4,
+  "anchors": [
+    4.26, 11.51, 18.75, 25.98, 33.20, 40.42, 47.63, 54.85, 62.06,
+    69.28, 76.50, 83.71, 90.92, 98.13, 105.33, 112.54, 119.74,
+    126.94, 134.13, 141.33, 148.52, 155.71, 162.91, 170.10, 177.28,
+    184.47, 191.655, 198.835, 206.00, 213.15, 220.32, 227.48,
+    234.65, 241.82, 248.98, 256.15, 263.32, 270.48, 277.64,
+    284.805, 291.97, 299.14
+  ],
+  "cues": [
+    {"seconds": 0, "shot": "Reveal a winged #75 crest above the jersey in navy and gold. Start a low thunder roll."},
+    {"seconds": 2.38, "shot": "Reveal the title on the first note. Place the extended-glove cutout on the right, clear of the type."},
+    {"bar": 2.75, "shot": "Move in on eyes, glove and grip. Leave room for the windup."},
+    {"bar": 8, "shot": "Introduce the pitcher with a custom portrait graphic."},
+    {"bar": 14, "shot": "Split the windup into three panels, then accelerate the delivery."},
+    {"bar": 16, "shot": "Land the release on the bass entrance. Keep the ball in frame and carry the motion through."},
+    {"bar": 24, "shot": "Open out to the ballpark. Follow the path of the catch."},
+    {"bar": 32, "shot": "Return to the mound from a new angle."},
+    {"bar": 40, "shot": "Show the batter loading. Match the contact burst to the next downbeat."},
+    {"bar": 41, "shot": "Accent bat contact, then show the run to first."},
+    {"bar": 48, "shot": "Use a batting poster to introduce the road uniform and dugout sequence."},
+    {"bar": 56, "shot": "Reset on a still portrait. Repeat the delivery from another angle."},
+    {"bar": 68, "shot": "Use two short graphic accents between phases of the pitch."},
+    {"bar": 72, "shot": "Follow a comebacker from the ground to the throw."},
+    {"bar": 76, "shot": "Build to bat contact at bar 78, then let the follow-through breathe."},
+    {"bar": 84, "shot": "Introduce the next rally with a portrait, then cut between pitching and outfield action."},
+    {"bar": 100, "shot": "Move to practice in monochrome. Group vertical frames by delivery phase."},
+    {"bar": 112, "shot": "Restore warm color at sunset and slow the camera move."},
+    {"bar": 120, "shot": "Move in on a focused portrait before the return to game action."},
+    {"bar": 124, "shot": "Reprise the pitcher graphic. Cut the final pitching and batting bursts on accents."},
+    {"bar": 140, "shot": "Give teammates and the group a moment before the final build."},
+    {"bar": 148, "shot": "Tighten the cuts through hitting, fielding and the last release."},
+    {"bar": 158, "shot": "Resolve on the trophy, team and a candid smile."},
+    {"bar": 164, "shot": "End on a new over-the-shoulder portrait at left with #75 and the Canadian flag visible. Hold the title at right and fade with the tail."}
+  ]
+}

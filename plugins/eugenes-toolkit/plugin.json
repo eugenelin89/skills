@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eugenes-toolkit",
+  "version": "1.0.0",
+  "description": "Convert and organize MP3s or make beat-synced baseball videos from player photos and a song.",
+  "author": {
+    "name": "Eugene Lin"
+  },
+  "repository": "https://github.com/eugenelin89/skills",
+  "keywords": [
+    "mp3",
+    "audio",
+    "baseball",
+    "music-video"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Eugene's Toolkit",
+        "shortDescription": "Make tagged MP3s and baseball music videos",
+        "longDescription": "Convert a recording to a tagged MP3, verify it and file it by artist and album in Google Drive. Plan or render a baseball intro from player photos and music using the included timing tools and optional Thunder Mode preset.",
+        "developerName": "Eugene Lin",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/eugenelin89/skills",
+        "defaultPrompt": [
+          "Convert my attached recording to a tagged 320 kbps MP3.",
+          "Plan a 30-second baseball intro with three-second opening and closing posters."
+        ]
+      }
+    }
+  }
+}

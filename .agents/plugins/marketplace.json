@@ -1,0 +1,20 @@
+{
+  "name": "eugenelin89",
+  "interface": {
+    "displayName": "Eugene Lin"
+  },
+  "plugins": [
+    {
+      "name": "eugenes-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/eugenes-toolkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

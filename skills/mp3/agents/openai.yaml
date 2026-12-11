@@ -1,0 +1,8 @@
+interface:
+  display_name: "MP3"
+  short_description: "Convert, tag and verify an MP3 for local or Drive storage"
+  default_prompt: "Use $mp3 to convert this recording to a tagged 320 kbps MP3 and save it in my Google Drive music folder."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
