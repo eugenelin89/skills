@@ -4,11 +4,23 @@ Start with a **prompt** for a request you want to repeat. Use a **skill** when t
 
 ## Collection
 
-| Prompt | Example | What it does |
-| --- | --- | --- |
-| [Baseball player music video](prompts/video/baseball-player-intro/PROMPT.md) | [Thunder Mode · #75](prompts/video/baseball-player-intro/examples/thunder-mode.md) | Turns photos and a song into a beat-synced player introduction with custom opening and closing artwork. |
+| Prompt | Skill | Example | What it does |
+| --- | --- | --- | --- |
+| [Baseball player music video](prompts/video/baseball-player-intro/PROMPT.md) | [Baseball Music Video](skills/baseball-music-video/SKILL.md) | [Thunder Mode · #75](prompts/video/baseball-player-intro/examples/thunder-mode.md) | Turns photos and a song into a beat-synced player introduction with custom opening and closing artwork. |
 
 [Skills directory](skills/README.md) · [Prompt template](templates/prompt.md) · [Skill template](templates/skill.md)
+
+## Use the video skill
+
+From a chat with access to this repository, try the following request.
+
+```text
+Use skills/baseball-music-video/SKILL.md and the saved Thunder Mode preset.
+Plan a 30-second teaser with music under both three-second posters.
+Show me the timing, tools and ETA before rendering.
+```
+
+For another player, supply the name, number, team, song, photo folders and destination. The [skill guide](skills/README.md) also shows how to invoke an installed copy.
 
 ## Reuse a prompt
 

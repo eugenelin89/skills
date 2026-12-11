@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baseball Music Video"
+  short_description: "Turn player photos and a song into a cinematic baseball intro"
+  default_prompt: "Use $baseball-music-video to plan a beat-synced player intro from my photos and song, with custom opening and closing artwork."
