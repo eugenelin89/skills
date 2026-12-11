@@ -1,5 +1,7 @@
 # Prompts and skills
 
+**[Install and use a skill on your Mac or in ChatGPT](skills/README.md)** · [Try a skill without installing](skills/README.md#try-it-without-installing)
+
 Start with a **prompt** for a request you want to repeat. Use a **skill** when the job needs a repeatable procedure, reference material, or scripts.
 
 ## Collection
