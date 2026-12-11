@@ -1,1 +1,29 @@
-# skills
+# Prompts and skills
+
+Start with a **prompt** for a request you want to repeat. Use a **skill** when the job needs a repeatable procedure, reference material, or scripts.
+
+## Collection
+
+| Prompt | Example | What it does |
+| --- | --- | --- |
+| [Baseball player music video](prompts/video/baseball-player-intro/PROMPT.md) | [Thunder Mode · #75](prompts/video/baseball-player-intro/examples/thunder-mode.md) | Turns photos and a song into a beat-synced player introduction with custom opening and closing artwork. |
+
+[Skills directory](skills/README.md) · [Prompt template](templates/prompt.md) · [Skill template](templates/skill.md)
+
+## Reuse a prompt
+
+Open the prompt, fill in the inputs, and paste the request into a new chat. With a coding agent working in this repository, you can also refer to a file directly.
+
+```text
+Read prompts/video/baseball-player-intro/PROMPT.md and use the settings in
+prompts/video/baseball-player-intro/examples/thunder-mode.md.
+Check that the source files are available and give me the plan first.
+```
+
+## Add to the collection
+
+1. **Prompt** — Copy [the prompt template](templates/prompt.md) to `prompts/<category>/<name>/PROMPT.md`. Use short lowercase names with hyphens. Save a successful run in the adjacent `examples/` folder.
+2. **Skill** — Follow the [skill guide](skills/README.md) and create `skills/<name>/SKILL.md`. Keep any supporting files with that skill.
+3. **Index** — Link the new entry here with a short description so you can find it again. Git keeps the version history.
+
+Keep source media, renders, credentials, and private notes outside Git. The root `local/` directory is ignored for that purpose. Review examples for names and local paths before sharing the repository.
